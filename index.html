@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Klara &amp; Marc-Alexandre · 7. 5. 2027</title>
+  <meta name="description" content="Svatba Klary a Marc-Alexandra — 7. května 2027 na farmě Vletice" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="is-loading">
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__mark">
+      <span class="preloader__letter">K</span>
+      <span class="preloader__amp">&amp;</span>
+      <span class="preloader__letter">M</span>
+    </div>
+    <div class="preloader__line"></div>
+  </div>
+
+  <div class="shutter" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="cursor" aria-hidden="true"></div>
+
+  <div class="lang" data-lang-root>
+    <button
+      type="button"
+      class="lang__trigger"
+      aria-expanded="false"
+      aria-haspopup="listbox"
+      aria-controls="lang-menu"
+      data-i18n-aria="lang.label"
+      aria-label="Jazyk"
+    >
+      <span class="lang__code" data-lang-label>ČJ</span>
+      <svg class="lang__chevron" width="10" height="6" viewBox="0 0 10 6" aria-hidden="true">
+        <path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <ul class="lang__menu" id="lang-menu" role="listbox">
+      <li role="option">
+        <button type="button" class="lang__option is-active" data-lang="cs" aria-selected="true">ČJ</button>
+      </li>
+      <li role="option">
+        <button type="button" class="lang__option" data-lang="fr" aria-selected="false">FR</button>
+      </li>
+      <li role="option">
+        <button type="button" class="lang__option" data-lang="en" aria-selected="false">EN</button>
+      </li>
+    </ul>
+  </div>
+
+  <header class="site-header">
+    <a class="logo" href="#uvod">K &amp; M</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Hlavní navigace">
+      <a href="#kdy-kde" data-i18n="nav.when">Kdy &amp; kde</a>
+      <a href="#harmonogram" data-i18n="nav.schedule">Harmonogram</a>
+      <a href="#dress-code" data-i18n="nav.dress">Dress code</a>
+      <a href="#dary" data-i18n="nav.gifts">Dary</a>
+      <a href="#pribeh" data-i18n="nav.story">Náš příběh</a>
+      <a href="#fotografie" data-i18n="nav.photos">Fotografie</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="uvod" class="hero">
+      <div class="hero__florals hero__florals--left" aria-hidden="true"></div>
+      <div class="hero__florals hero__florals--right" aria-hidden="true"></div>
+      <div class="hero__soft-veil" aria-hidden="true"></div>
+      <div class="hero__content">
+        <h1 class="hero__names">
+          <span class="mask-line"><span>Klara</span></span>
+          <span class="hero__ampersand mask-line"><span>&amp;</span></span>
+          <span class="mask-line"><span>Marc-Alexandre</span></span>
+        </h1>
+        <p class="hero__date" data-i18n="hero.date">7. května 2027</p>
+        <p class="hero__intro" data-i18n="hero.intro">
+          S radostí Vás zveme na naši svatbu, která se uskuteční dne 7. května 2027 na farmě Vletice.
+        </p>
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="countdown__item">
+            <span class="countdown__num" data-unit="days">—</span>
+            <span class="countdown__label" data-i18n="countdown.days">dní</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__num" data-unit="hours">—</span>
+            <span class="countdown__label" data-i18n="countdown.hours">hodin</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__num" data-unit="minutes">—</span>
+            <span class="countdown__label" data-i18n="countdown.minutes">minut</span>
+          </div>
+          <div class="countdown__item">
+            <span class="countdown__num" data-unit="seconds">—</span>
+            <span class="countdown__label" data-i18n="countdown.seconds">sekund</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kdy-kde" class="section">
+      <div class="section__inner">
+        <p class="eyebrow" data-i18n="when.eyebrow">Setkání</p>
+        <h2 data-i18n="when.title">Kdy a kde se potkáme</h2>
+        <p class="lead" data-i18n="when.lead">Svatba se koná 7. května 2027 v Česku — obřad v Příbrami a oslava na farmě Vletice.</p>
+
+        <div class="place-grid">
+          <article class="place">
+            <h3 data-i18n="when.ceremony">Svatební obřad</h3>
+            <dl>
+              <div>
+                <dt data-i18n="when.datetime">Datum a čas</dt>
+                <dd data-i18n="when.ceremonyTime">7. 5. 2027 · 14:00</dd>
+              </div>
+              <div>
+                <dt data-i18n="when.place">Místo</dt>
+                <dd data-i18n="when.ceremonyPlace">Svatá Hora v Příbrami</dd>
+              </div>
+              <div>
+                <dt data-i18n="when.address">Adresa</dt>
+                <dd data-i18n="when.ceremonyAddress">Svatá Hora, Příbram, Česko</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="place">
+            <h3 data-i18n="when.reception">Hostina a oslava</h3>
+            <dl>
+              <div>
+                <dt data-i18n="when.datetime">Datum a čas</dt>
+                <dd data-i18n="when.receptionTime">7. 5. 2027 · od 16:00</dd>
+              </div>
+              <div>
+                <dt data-i18n="when.place">Místo</dt>
+                <dd data-i18n="when.receptionPlace">Farma Vletice</dd>
+              </div>
+              <div>
+                <dt data-i18n="when.address">Adresa</dt>
+                <dd data-i18n="when.receptionAddress">Vletice, Česko</dd>
+              </div>
+              <div>
+                <dt data-i18n="when.map">Mapa</dt>
+                <dd><span class="muted" data-i18n="when.mapSoon">Odkaz na Google Maps — doplníme</span></dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+
+        <div class="info-blocks">
+          <article class="info-block">
+            <h3 data-i18n="when.parkingTitle">Parkování a doprava</h3>
+            <p data-i18n="when.parkingText">Informace o parkování a dopravě k farmě Vletice doplníme.</p>
+          </article>
+          <article class="info-block">
+            <h3 data-i18n="when.stayTitle">Ubytování — chata &amp; chalupa</h3>
+            <p data-i18n-html="when.stayText">
+              Pro francouzské (i české) hosty doporučujeme pronájem <strong>chaty</strong> nebo <strong>chalupy</strong>
+              v okolí farmy Vletice. Konkrétní tipy doplníme.
+            </p>
+            <p class="muted fr-hint" data-i18n-html="when.stayHint">Pour nos invités français : nous recommandons de louer une <em>chata</em> ou une <em>chalupa</em> près de Vletice.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="harmonogram" class="section section--soft">
+      <div class="section__inner">
+        <p class="eyebrow" data-i18n="schedule.eyebrow">Průběh dne</p>
+        <h2 data-i18n="schedule.title">Harmonogram</h2>
+        <p class="lead" data-i18n="schedule.lead">Stručný přehled svatebního dne — detaily v pozvánce.</p>
+
+        <ol class="timeline">
+          <li>
+            <time>14:00</time>
+            <div>
+              <h3 data-i18n="schedule.ceremony">Svatební obřad se mší</h3>
+              <p data-i18n="schedule.ceremonyPlace">Svatá Hora v Příbrami</p>
+            </div>
+          </li>
+          <li>
+            <time>15:30</time>
+            <div>
+              <h3 data-i18n="schedule.photos">Společné focení</h3>
+            </div>
+          </li>
+          <li>
+            <time>16:00</time>
+            <div>
+              <h3 data-i18n="schedule.toast">Svatební přípitek a grilování</h3>
+              <p data-i18n="schedule.toastPlace">Farma Vletice</p>
+            </div>
+          </li>
+          <li>
+            <time>17:00</time>
+            <div>
+              <h3 data-i18n="schedule.cake">Krájení dortu</h3>
+            </div>
+          </li>
+          <li>
+            <time>19:00</time>
+            <div>
+              <h3 data-i18n="schedule.dance">První tanec a večerní zábava</h3>
+            </div>
+          </li>
+          <li>
+            <time>21:00</time>
+            <div>
+              <h3 data-i18n="schedule.dinner">Druhá večeře</h3>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="dress-code" class="section">
+      <div class="section__inner">
+        <p class="eyebrow" data-i18n="dress.eyebrow">Styl</p>
+        <h2 data-i18n="dress.title">Dress code</h2>
+        <p class="lead" data-i18n-html="dress.lead">Přejeme si <em>formal attire</em>. Uvítáme, pokud přijdete v jarních barvách.</p>
+
+        <div class="palette-row">
+          <div class="palette">
+            <h3 data-i18n="dress.spring">Jarní paleta</h3>
+            <ul class="swatches" data-i18n-aria="dress.springAria" aria-label="Doporučené barvy">
+              <li style="--swatch:#F0E2CF" title="Písek"><span data-i18n="color.sand">Písek</span></li>
+              <li style="--swatch:#7F8F55" title="Sage"><span>Sage</span></li>
+              <li style="--swatch:#5B7EB5" title="Nebeská"><span data-i18n="color.sky">Nebeská</span></li>
+              <li style="--swatch:#C97B8E" title="Lila"><span>Lila</span></li>
+              <li style="--swatch:#E6C56A" title="Meruňka"><span data-i18n="color.apricot">Meruňka</span></li>
+              <li style="--swatch:#A8BFA8" title="Mátová"><span data-i18n="color.mint">Máta</span></li>
+            </ul>
+          </div>
+          <div class="palette palette--nogo">
+            <h3 data-i18n="dress.nogo">No-go barvy</h3>
+            <ul class="swatches" data-i18n-aria="dress.nogoAria" aria-label="Nevhodné barvy">
+              <li style="--swatch:#1a1a1a" title="Černá"><span data-i18n="color.black">Černá</span></li>
+              <li style="--swatch:#ffffff; --border:1px solid #c8c4bc" title="Bílá"><span data-i18n="color.white">Bílá</span></li>
+              <li style="--swatch:#f5f0e6" title="Smetanová"><span data-i18n="color.cream">Krém</span></li>
+              <li style="--swatch:#e8e4dc" title="Ivory"><span>Ivory</span></li>
+              <li style="--swatch:#ff0033" title="Ostrá červená"><span data-i18n="color.red">Červená</span></li>
+              <li style="--swatch:#39ff14" title="Reflexní"><span>Neon</span></li>
+            </ul>
+            <p class="palette__note" data-i18n="dress.nogoNote">Černá, bílá a její odstíny, ostré / reflexní barvy.</p>
+          </div>
+        </div>
+
+        <div class="tips">
+          <p data-i18n="dress.tip1">Hostina je venku — doporučujeme vzít si obuv na přezutí.</p>
+          <p data-i18n="dress.tip2">Na místě je bazén; plavky dle osobního uvážení.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dary" class="section section--soft">
+      <div class="section__inner section__inner--narrow">
+        <p class="eyebrow" data-i18n="gifts.eyebrow">Dary</p>
+        <h2 data-i18n="gifts.title">Svatební dary</h2>
+        <p class="gift-text" data-i18n="gifts.text">
+          Největším darem je pro nás vaše přítomnost.
+          Pokud byste nás přesto chtěli obdarovat, budeme vděční za příspěvek na společný život — ve formě peněžního daru.
+        </p>
+      </div>
+    </section>
+
+    <section id="pribeh" class="section">
+      <div class="section__inner">
+        <p class="eyebrow" data-i18n="story.eyebrow">O nás</p>
+        <h2 data-i18n="story.title">Náš příběh</h2>
+        <div class="story">
+          <div class="story__text">
+            <h3 data-i18n="story.met">Jak jsme se poznali</h3>
+            <p class="muted" data-i18n="common.coming">Text bude doplněn.</p>
+            <h3 data-i18n="story.together">Jak dlouho jsme spolu</h3>
+            <p class="muted" data-i18n="common.coming">Text bude doplněn.</p>
+          </div>
+          <div class="story__video">
+            <div class="video-placeholder" role="img" data-i18n-aria="story.videoAria" aria-label="Video — bude doplněno">
+              <span data-i18n="story.video">Video bude doplněno</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fotografie" class="section section--soft">
+      <div class="section__inner">
+        <p class="eyebrow" data-i18n="photos.eyebrow">Vzpomínky</p>
+        <h2 data-i18n="photos.title">Fotografie</h2>
+        <p class="lead" data-i18n="photos.lead">Sdílejte s námi momenty ze svatby — a po svatbě se vraťte do galerie.</p>
+
+        <p id="photo-config-banner" class="photo-config-banner muted" hidden data-i18n="photos.configMissing">
+          Galerie ještě není připojená — doplníme odkaz před svatbou.
+        </p>
+
+        <div class="photo-share">
+          <article class="qr-card">
+            <h3 data-i18n="photos.share">Sdílení fotek</h3>
+            <p data-i18n="photos.shareText">Nahrajte fotky přímo zde.</p>
+
+            <form id="photo-upload-form" class="photo-upload" novalidate>
+              <label class="photo-upload__label" for="photo-file">
+                <span data-i18n="photos.uploadLabel">Vybrat fotografie</span>
+              </label>
+              <input
+                id="photo-file"
+                class="photo-upload__input"
+                type="file"
+                accept="image/*"
+                multiple
+              />
+              <button type="submit" class="btn photo-upload__btn" data-i18n="photos.uploadBtn">Nahrát</button>
+              <p id="photo-upload-status" class="photo-upload__status muted small" hidden aria-live="polite"></p>
+            </form>
+          </article>
+
+          <article class="gallery-card">
+            <h3 data-i18n="photos.gallery">Svatební galerie</h3>
+            <p id="photo-gallery-note" data-i18n="photos.galleryText">Fotky hostů se zobrazí níže, jakmile je někdo nahraje.</p>
+            <p id="photo-gallery-empty" class="photo-gallery__empty muted" data-i18n="photos.galleryEmpty">
+              Zatím žádné fotografie — buďte první.
+            </p>
+            <div id="photo-gallery" class="photo-gallery" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer__names">Klara &amp; Marc-Alexandre</p>
+    <p class="footer__date">7. 5. 2027</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/photos.js"></script>
+</body>
+</html>
