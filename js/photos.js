@@ -51,7 +51,18 @@
 
   function publicUrl(path) {
     const base = cfg.url.replace(/\/$/, "");
-    return `${base}/storage/v1/object/public/${cfg.bucket}/${path}`;
+    const encoded = String(path)
+      .split("/")
+      .map((part) => encodeURIComponent(part))
+      .join("/");
+    return `${base}/storage/v1/object/public/${cfg.bucket}/${encoded}`;
+  }
+
+  function initStoryVideo() {
+    const video = document.getElementById("story-video");
+    const fileName = (cfg.storyVideo || "").trim();
+    if (!video || !isConfigured() || !fileName) return;
+    video.src = publicUrl(fileName);
   }
 
   function renderGallery(files) {
@@ -164,6 +175,8 @@
   }
 
   function init() {
+    initStoryVideo();
+
     if (!isConfigured()) {
       showUnconfigured();
       return;

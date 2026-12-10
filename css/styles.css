@@ -529,11 +529,24 @@ p {
   font-weight: 500;
 }
 
+.story__video-player,
 .video-placeholder {
   width: 100%;
   max-width: 100%;
   min-width: 0;
   min-height: 0;
+  border: 1px solid var(--line);
+  aspect-ratio: 16 / 10;
+  background: var(--bg-soft);
+}
+
+.story__video-player {
+  display: block;
+  object-fit: cover;
+  color: var(--olive);
+}
+
+.video-placeholder {
   display: grid;
   place-items: center;
   text-align: center;
@@ -546,8 +559,6 @@ p {
   font-family: var(--font-display);
   font-size: 1.15rem;
   letter-spacing: 0.03em;
-  border: 1px solid var(--line);
-  aspect-ratio: 16 / 10;
 }
 
 .countdown {
